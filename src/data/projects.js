@@ -31,7 +31,7 @@ export const projects = [
     name: "CarameloFinder",
     description:
       "A platform to publish and find reports about lost and found pets.",
-    image: "/caramelo.png",
+    image: `${import.meta.env.BASE_URL}caramelo.png`,
     tech: ["React", "Node.js", "SQLite"],
     url: "https://caramelo-finder.vercel.app",
     githubUrl: "https://github.com/slimandiv-prog/CarameloFinder.git",
@@ -42,7 +42,7 @@ export const projects = [
     name: "Calculator",
     description:
       "A responsive calculator built using HTML, CSS, and JavaScript.",
-    image: "/calculator.jpg",
+    image: `${import.meta.env.BASE_URL}calculator.jpg`,
     tech: ["HTML", "CSS", "JavaScript"],
     url: "https://slimandiv-prog.github.io/NovaCalc/",
     githubUrl: "https://github.com/slimandiv-prog/NovaCalc.git",
