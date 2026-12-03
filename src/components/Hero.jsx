@@ -78,7 +78,10 @@ export default function Hero() {
         <div className="avatar">
          
           
-<img src="/profile.png" alt="Sulaiman Daudi" />        </div>
+<img
+  src={`${import.meta.env.BASE_URL}profile.png`}
+  alt="Sulaiman Daudi"
+/>       </div>
       </div>
 
     </section>
