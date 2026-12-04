@@ -61,7 +61,7 @@ export default function Hero() {
             <Mail className="email-icon" />
           </a>
           <a
-            href="https://wa.me/11975161996"
+            href="https://wa.me/5511975161996"
             target="_blank"
             rel="noreferrer"
             aria-label="WhatsApp"
